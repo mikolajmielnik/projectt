@@ -1,1 +1,1 @@
-pierwszy
+edycja pliku 1.txt
